@@ -2,9 +2,17 @@
 
   <PropertyGroup>
     <TargetFramework>net5.0</TargetFramework>
+    <Version>1.0.1</Version>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Title>Security Cryptography</Title>
-    <Description>Security Cryptography </Description>
+    <Description>SPB Hashing, Encoding, and Decoding algorithms (SPB128, SPB192, SPB256, SPB288, SPB384, SPB512, SPBEncoding, SPBDecoding).</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/SpCoreProject/SPBHashing</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/SpCoreProject/SPBHashing</RepositoryUrl>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
 
 </Project>
